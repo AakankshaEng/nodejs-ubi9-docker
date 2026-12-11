@@ -1,0 +1,12 @@
+{
+  "name": "nodejs-ubi9-app",
+  "version": "1.0.0",
+  "description": "Node.js application on UBI 9",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
